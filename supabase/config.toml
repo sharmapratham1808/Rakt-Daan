@@ -1,0 +1,4 @@
+project_id = "lxtkevtqspelaejpjowg"
+
+[functions.send-donation-reminder]
+verify_jwt = false
